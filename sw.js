@@ -1,5 +1,5 @@
 // Portal Mitra Kerja PWA. Naikkan SW_VERSI setiap ada perubahan file (Safari hanya memperbarui bila isi sw.js berubah).
-var SW_VERSI = 'mitra-2026-12-14a';
+var SW_VERSI = 'mitra-2026-12-15a';
 var FILE = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(SW_VERSI).then(function (c) {
